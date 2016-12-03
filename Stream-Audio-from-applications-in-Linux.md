@@ -11,6 +11,6 @@ In pavucontrol your application should appear using Loopback Analog Stereo
 
 ![pavucontrol](https://img.ugjka.net/vblPkisB.png)
 
-## Now let's use arecord to pipe audio into mp3 transcoder and then into dumb-mp3-streamer
+## Now let's use sox to do the magic
 
-```arecord -B 2000000 -D hw:1,1 -f cd | lame - - | dumb-mp3-livestreamer```
+```sox -t alsa hw:1,1 -t mp3 - | dumb-mp3-livestreamer```
