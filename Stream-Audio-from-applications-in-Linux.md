@@ -13,6 +13,6 @@ In pavucontrol your application should appear using Loopback Analog Stereo
 
 ## Now let's use sox to do the magic
 
-```sox -t alsa hw:1,1 -t mp3 - | dumb-mp3-streamer -live true```
+```sox -t alsa hw:1,1 -t mp3 - | dumb-mp3-streamer```
 
 If you have multiple audio cards you'll need to adjustt hw1,1 part to something else like hw2,1 check `arecord -l` for your Loopback number
